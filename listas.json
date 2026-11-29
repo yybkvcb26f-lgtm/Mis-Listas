@@ -31,7 +31,10 @@
     "Mango – 150 g · Aldi",
     "Pan – 1 barra de 250 g (necesitas 230 g) · Lidl",
     "Jamón ibérico – 1 sobre de 100 g (necesitas 80 g) · Lidl",
-    "Atún – 80 g · Mercadona",
+    {
+      "texto": "Atún – 80 g · Mercadona",
+      "hecho": true
+    },
     "Verduras para asar – 1 bolsa de 450 g (necesitas 200 g) · Mercadona",
     "Wraps integrales – 1 paquete de 6 ud (necesitas 3 ud) · Mercadona",
     "Cacao 100% – 1 bote de 250 g (necesitas 20 g) · Mercadona",

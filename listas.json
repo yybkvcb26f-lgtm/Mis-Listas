@@ -41,7 +41,10 @@
     },
     "Plátanos – 1 ud · Aldi",
     "Mango – 150 g · Aldi",
-    "Pan – 1 barra de 250 g (necesitas 230 g) · Lidl",
+    {
+      "texto": "Pan – 1 barra de 250 g (necesitas 230 g) · Lidl",
+      "hecho": true
+    },
     "Jamón ibérico – 1 sobre de 100 g (necesitas 80 g) · Lidl",
     {
       "texto": "Atún – 80 g · Mercadona",

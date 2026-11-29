@@ -58,7 +58,10 @@
       "texto": "Granola – 1 sobre de 250 g (necesitas 60 g) · BM",
       "hecho": true
     },
-    "Quinoa – 90 g · Mercadona",
+    {
+      "texto": "Quinoa – 90 g · Mercadona",
+      "hecho": true
+    },
     "Salmón – 180 g · Mercadona"
   ]
 }

@@ -23,7 +23,10 @@
       "hecho": true
     },
     "Fresas – 150 g · Aldi",
-    "Arándanos – 1 tarrina de 125 g (necesitas 50 g) · Aldi",
+    {
+      "texto": "Arándanos – 1 tarrina de 125 g (necesitas 50 g) · Aldi",
+      "hecho": true
+    },
     "Plátanos – 1 ud · Aldi",
     "Mango – 150 g · Aldi",
     "Pan – 1 barra de 250 g (necesitas 230 g) · Lidl",

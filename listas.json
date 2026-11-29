@@ -50,7 +50,10 @@
       "texto": "Atún – 80 g · Mercadona",
       "hecho": true
     },
-    "Verduras para asar – 1 bolsa de 450 g (necesitas 200 g) · Mercadona",
+    {
+      "texto": "Verduras para asar – 1 bolsa de 450 g (necesitas 200 g) · Mercadona",
+      "hecho": true
+    },
     "Wraps integrales – 1 paquete de 6 ud (necesitas 3 ud) · Mercadona",
     {
       "texto": "Cacao 100% – 1 bote de 250 g (necesitas 20 g) · Mercadona",

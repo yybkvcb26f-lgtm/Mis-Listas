@@ -4,7 +4,10 @@
       "texto": "Aguacate – 1 ud · Aldi",
       "hecho": true
     },
-    "Tomate – 4 ud · Aldi",
+    {
+      "texto": "Tomate – 4 ud · Aldi",
+      "hecho": true
+    },
     "Huevos – 1 docena de 12 ud (necesitas 4 ud) · Aldi",
     "Entrecot – 250 g · Aldi",
     {

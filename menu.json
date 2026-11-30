@@ -122,7 +122,8 @@
         "grasa": 15
       },
       "comida": {
-        "plato": "Ensalada templada de pasta con jamón cocido"
+        "plato": "Ensalada templada de pasta con jamón cocido",
+        "hecha": true
       },
       "cena": {
         "plato": "Pollo al curry con leche de coco y verduras asadas",

@@ -5,7 +5,7 @@
       "hecho": true
     },
     {
-      "texto": "Tomate – 3 ud · Aldi",
+      "texto": "Tomate – 2 ud · Aldi",
       "hecho": true
     },
     "Huevos – 1 docena de 12 ud (necesitas 4 ud) · Aldi",
@@ -16,10 +16,9 @@
     },
     "Pavo en lonchas – 1 paquete de 150 g (necesitas 150 g) · Aldi",
     {
-      "texto": "Queso – 1 paquete de 250 g (necesitas 70 g) · Aldi",
+      "texto": "Queso – 1 paquete de 250 g (necesitas 40 g) · Aldi",
       "hecho": true
     },
-    "Jamón cocido – 1 paquete de 200 g (necesitas 120 g) · Aldi",
     {
       "texto": "Kiwis – 2 ud · Aldi",
       "hecho": true
@@ -58,11 +57,7 @@
       "hecho": true
     },
     {
-      "texto": "Pasta – 1 paquete de 500 g (necesitas 130 g) · BM",
-      "hecho": true
-    },
-    {
-      "texto": "Zanahorias – 1 bolsa de 1 kg (necesitas 150 g) · BM",
+      "texto": "Zanahorias – 1 bolsa de 1 kg (necesitas 100 g) · BM",
       "hecho": true
     },
     {

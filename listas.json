@@ -36,7 +36,10 @@
       "texto": "Frambuesas – 1 tarrina de 150 g (necesitas 80 g) · Aldi",
       "hecho": true
     },
-    "Fresas – 150 g · Aldi",
+    {
+      "texto": "Fresas – 150 g · Aldi",
+      "hecho": true
+    },
     {
       "texto": "Arándanos – 1 tarrina de 125 g (necesitas 50 g) · Aldi",
       "hecho": true

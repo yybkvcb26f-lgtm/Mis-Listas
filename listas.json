@@ -9,7 +9,10 @@
       "hecho": true
     },
     "Huevos – 1 docena de 12 ud (necesitas 4 ud) · Aldi",
-    "Entrecot – 250 g · Aldi",
+    {
+      "texto": "Entrecot – 250 g · Aldi",
+      "hecho": true
+    },
     {
       "texto": "Boniato – 300 g · Aldi",
       "hecho": true

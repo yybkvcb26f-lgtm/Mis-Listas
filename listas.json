@@ -17,7 +17,10 @@
       "texto": "Boniato – 300 g · Aldi",
       "hecho": true
     },
-    "Pavo en lonchas – 1 paquete de 150 g (necesitas 150 g) · Aldi",
+    {
+      "texto": "Pavo en lonchas – 1 paquete de 150 g (necesitas 150 g) · Aldi",
+      "hecho": true
+    },
     {
       "texto": "Queso – 1 paquete de 250 g (necesitas 40 g) · Aldi",
       "hecho": true

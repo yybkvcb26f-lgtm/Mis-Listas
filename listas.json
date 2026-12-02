@@ -8,7 +8,10 @@
       "texto": "Tomate – 1 ud · Aldi",
       "hecho": true
     },
-    "Huevos – 1 docena de 12 ud (necesitas 4 ud) · Aldi",
+    {
+      "texto": "Huevos – 1 docena de 12 ud (necesitas 4 ud) · Aldi",
+      "hecho": true
+    },
     {
       "texto": "Entrecot – 250 g · Aldi",
       "hecho": true

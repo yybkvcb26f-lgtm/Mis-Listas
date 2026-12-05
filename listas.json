@@ -5,14 +5,6 @@
       "hecho": true
     },
     {
-      "texto": "Entrecot – 250 g · Aldi",
-      "hecho": true
-    },
-    {
-      "texto": "Boniato – 300 g · Aldi",
-      "hecho": true
-    },
-    {
       "texto": "Pavo en lonchas – 1 paquete de 150 g (necesitas 150 g) · Aldi",
       "hecho": true
     },
@@ -21,28 +13,12 @@
       "hecho": true
     },
     {
-      "texto": "Yogur natural – 1 pack de 500 g (necesitas 250 g) · Aldi",
-      "hecho": true
-    },
-    {
-      "texto": "Fresas – 150 g · Aldi",
-      "hecho": true
-    },
-    {
-      "texto": "Arándanos – 1 tarrina de 125 g (necesitas 50 g) · Aldi",
-      "hecho": true
-    },
-    {
-      "texto": "Verduras para asar – 1 bolsa de 450 g (necesitas 200 g) · Mercadona",
+      "texto": "Yogur natural – 1 pack de 500 g (necesitas 125 g) · Aldi",
       "hecho": true
     },
     "Wraps integrales – 1 paquete de 6 ud (necesitas 3 ud) · Mercadona",
     {
       "texto": "Tomates cherry – 1 tarrina de 250 g (necesitas 100 g) · BM",
-      "hecho": true
-    },
-    {
-      "texto": "Granola – 1 sobre de 250 g (necesitas 30 g) · BM",
       "hecho": true
     }
   ]

@@ -5,14 +5,6 @@
       "hecho": true
     },
     {
-      "texto": "Tomate – 1 ud · Aldi",
-      "hecho": true
-    },
-    {
-      "texto": "Huevos – 1 docena de 12 ud (necesitas 4 ud) · Aldi",
-      "hecho": true
-    },
-    {
       "texto": "Entrecot – 250 g · Aldi",
       "hecho": true
     },
@@ -29,11 +21,7 @@
       "hecho": true
     },
     {
-      "texto": "Yogur natural – 1 pack de 500 g (necesitas 375 g) · Aldi",
-      "hecho": true
-    },
-    {
-      "texto": "Frambuesas – 1 tarrina de 150 g (necesitas 80 g) · Aldi",
+      "texto": "Yogur natural – 1 pack de 500 g (necesitas 250 g) · Aldi",
       "hecho": true
     },
     {
@@ -45,28 +33,16 @@
       "hecho": true
     },
     {
-      "texto": "Pan – 1 barra de 250 g (necesitas 100 g) · Lidl",
-      "hecho": true
-    },
-    {
-      "texto": "Atún – 80 g · Mercadona",
-      "hecho": true
-    },
-    {
       "texto": "Verduras para asar – 1 bolsa de 450 g (necesitas 200 g) · Mercadona",
       "hecho": true
     },
     "Wraps integrales – 1 paquete de 6 ud (necesitas 3 ud) · Mercadona",
     {
-      "texto": "Zanahorias – 1 bolsa de 1 kg (necesitas 100 g) · BM",
-      "hecho": true
-    },
-    {
       "texto": "Tomates cherry – 1 tarrina de 250 g (necesitas 100 g) · BM",
       "hecho": true
     },
     {
-      "texto": "Granola – 1 sobre de 250 g (necesitas 60 g) · BM",
+      "texto": "Granola – 1 sobre de 250 g (necesitas 30 g) · BM",
       "hecho": true
     }
   ]

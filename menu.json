@@ -34,7 +34,8 @@
           "kcal": 365,
           "proteina": 10,
           "grasa": 10
-        }
+        },
+        "hecha": true
       }
     },
     {

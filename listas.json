@@ -15,7 +15,10 @@
     "Boniato – 550 g · Aldi",
     "Entrecot – 250 g · Aldi",
     "Jamón cocido – 1 paquete de 200 g (necesitas 120 g) · Aldi",
-    "Kiwis – 4 ud · Aldi",
+    {
+      "texto": "Kiwis – 4 ud · Aldi",
+      "hecho": true
+    },
     "Frambuesas – 2 tarrinas de 150 g (necesitas 205 g) · Aldi",
     "Fresas – 150 g · Aldi",
     "Arándanos – 1 tarrina de 125 g (necesitas 50 g) · Aldi",

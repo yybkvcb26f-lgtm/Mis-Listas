@@ -44,7 +44,10 @@
       "hecho": true
     },
     "Crema de calabaza – 1 ud · BM",
-    "Pasta – 1 paquete de 500 g (necesitas 130 g) · BM",
+    {
+      "texto": "Pasta – 1 paquete de 500 g (necesitas 130 g) · BM",
+      "hecho": true
+    },
     "Zanahorias – 1 bolsa de 1 kg (necesitas 450 g) · BM",
     "Tomates cherry – 1 tarrina de 250 g (necesitas 200 g) · BM",
     "Granola – 1 sobre de 250 g (necesitas 60 g) · BM",

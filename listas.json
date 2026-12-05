@@ -26,7 +26,10 @@
     "Chocolate 70% – 1 tableta de 100 g (necesitas 20 g) · Aldi",
     "Manzanas – 1 ud · Aldi",
     "Plátanos – 1 ud · Aldi",
-    "Pan – 2 barras de 250 g (necesitas 310 g) · Lidl",
+    {
+      "texto": "Pan – 2 barras de 250 g (necesitas 310 g) · Lidl",
+      "hecho": true
+    },
     "Jamón ibérico – 1 sobre de 100 g (necesitas 80 g) · Lidl",
     "Atún – 80 g · Mercadona",
     "Verduras para asar – 2 bolsas de 450 g (necesitas 575 g) · Mercadona",

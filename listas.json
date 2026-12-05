@@ -33,7 +33,10 @@
     "Jamón ibérico – 1 sobre de 100 g (necesitas 80 g) · Lidl",
     "Atún – 80 g · Mercadona",
     "Verduras para asar – 2 bolsas de 450 g (necesitas 575 g) · Mercadona",
-    "Cebolla – 1 bolsa de 450 g (necesitas 75 g) · Mercadona",
+    {
+      "texto": "Cebolla – 1 bolsa de 450 g (necesitas 75 g) · Mercadona",
+      "hecho": true
+    },
     "Wraps integrales – 1 paquete de 6 ud (necesitas 3 ud) · Mercadona",
     "Salmón – 220 g · Mercadona",
     "Cacao 100% – 1 bote de 250 g (necesitas 30 g) · Mercadona",

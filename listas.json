@@ -1,25 +1,3 @@
 {
-  "compra": [
-    {
-      "texto": "Aguacate – 1 ud (usas ½) · Aldi",
-      "hecho": true
-    },
-    {
-      "texto": "Pavo en lonchas – 1 paquete de 150 g (necesitas 150 g) · Aldi",
-      "hecho": true
-    },
-    {
-      "texto": "Queso – 1 paquete de 250 g (necesitas 40 g) · Aldi",
-      "hecho": true
-    },
-    {
-      "texto": "Yogur natural – 1 pack de 500 g (necesitas 125 g) · Aldi",
-      "hecho": true
-    },
-    "Wraps integrales – 1 paquete de 6 ud (necesitas 3 ud) · Mercadona",
-    {
-      "texto": "Tomates cherry – 1 tarrina de 250 g (necesitas 100 g) · BM",
-      "hecho": true
-    }
-  ]
+  "compra": []
 }

@@ -1,5 +1,5 @@
 {
-  "semana": "Semana del 30 de noviembre al 6 de diciembre de 2026",
+  "semana": "Semana del 7 al 13 de diciembre de 2026",
   "nota": "Comidas de lunes a viernes en el comedor del trabajo.",
   "dias": [
     {
@@ -8,16 +8,15 @@
         "trabajo": true
       },
       "cena": {
-        "plato": "Bowl de quinoa con salmón, aguacate y tomate",
+        "plato": "Tortilla de atún y tomate con pan con tomate",
         "snack": "Tomates cherry 100 g",
         "fruta": "Kiwis 2 ud",
-        "postre": "Leche 250 ml con cacao 100% 10 g y avena 30 g",
+        "postre": "Yogur natural 125 g con frambuesas 80 g y granola 30 g",
         "extras": {
-          "kcal": 375,
-          "proteina": 17,
-          "grasa": 8
-        },
-        "hecha": true
+          "kcal": 355,
+          "proteina": 12,
+          "grasa": 11
+        }
       }
     },
     {
@@ -26,16 +25,15 @@
         "trabajo": true
       },
       "cena": {
-        "plato": "Tortilla de atún y tomate con pan con tomate",
-        "snack": "Zanahorias 100 g",
-        "fruta": "Manzana 1 ud",
-        "postre": "Yogur natural 125 g con frambuesas 80 g y granola 30 g",
+        "plato": "Crema de calabaza con pollo a la plancha y pan",
+        "snack": "Pimiento en tiras 100 g",
+        "fruta": "Fresas 150 g",
+        "postre": "Yogur natural 125 g con granola 30 g y arándanos 50 g",
         "extras": {
-          "kcal": 365,
-          "proteina": 10,
-          "grasa": 10
-        },
-        "hecha": true
+          "kcal": 315,
+          "proteina": 11,
+          "grasa": 11
+        }
       }
     },
     {
@@ -44,16 +42,15 @@
         "trabajo": true
       },
       "cena": {
-        "plato": "Entrecot con boniato asado y pimiento",
-        "snack": "Pimiento en tiras 100 g",
-        "fruta": "Fresas 150 g",
-        "postre": "Yogur natural 125 g con granola 30 g y arándanos 50 g",
+        "plato": "Presa ibérica con arroz, pimiento y cebolla",
+        "snack": "Zanahorias 100 g",
+        "fruta": "Mango 150 g",
+        "postre": "Chocolate 70% 20 g",
         "extras": {
-          "kcal": 315,
-          "proteina": 11,
-          "grasa": 11
-        },
-        "hecha": true
+          "kcal": 245,
+          "proteina": 4,
+          "grasa": 8
+        }
       }
     },
     {
@@ -64,14 +61,13 @@
       "cena": {
         "plato": "Wraps de pavo, aguacate y queso",
         "snack": "Tomates cherry 100 g",
-        "fruta": "Plátano 1 ud",
+        "fruta": "Frambuesas 125 g",
         "postre": "Yogur natural 125 g",
         "extras": {
-          "kcal": 200,
+          "kcal": 160,
           "proteina": 7,
-          "grasa": 4
-        },
-        "hecha": true
+          "grasa": 5
+        }
       }
     },
     {
@@ -82,14 +78,13 @@
       "cena": {
         "plato": "Tostas de jamón ibérico, tomate y queso",
         "snack": "Zanahorias 100 g",
-        "fruta": "Mango 150 g",
+        "fruta": "Kiwis 2 ud",
         "postre": "Leche 250 ml con cacao 100% 10 g y avena 30 g",
         "extras": {
           "kcal": 395,
-          "proteina": 16,
-          "grasa": 7
-        },
-        "hecha": true
+          "proteina": 17,
+          "grasa": 8
+        }
       }
     },
     {
@@ -101,20 +96,18 @@
         "grasa": 15
       },
       "comida": {
-        "plato": "Pasta con carne picada de ternera y sofrito",
-        "hecha": true
+        "plato": "Pollo marinado con arroz y pimientos asados"
       },
       "cena": {
-        "plato": "Crema de calabaza con pollo a la plancha y pan",
+        "plato": "Salmón al horno con boniato",
         "snack": "Zanahorias 100 g",
-        "fruta": "Plátano 1 ud",
-        "postre": "Yogur natural 125 g con frambuesas 80 g y granola 30 g",
+        "fruta": "Manzana 1 ud",
+        "postre": "Leche 250 ml con cacao 100% 10 g y avena 30 g",
         "extras": {
-          "kcal": 390,
-          "proteina": 11,
-          "grasa": 10
-        },
-        "hecha": true
+          "kcal": 385,
+          "proteina": 15,
+          "grasa": 7
+        }
       }
     },
     {
@@ -126,20 +119,18 @@
         "grasa": 15
       },
       "comida": {
-        "plato": "Ensalada templada de pasta con jamón cocido",
-        "hecha": true
+        "plato": "Entrecot con boniato asado y pimiento"
       },
       "cena": {
-        "plato": "Pollo al curry con leche de coco y verduras asadas",
+        "plato": "Ensalada templada de pasta con jamón cocido",
         "snack": "Zanahorias 100 g",
         "fruta": "Plátano 1 ud",
-        "postre": "Yogur natural 125 g con frambuesas 80 g y granola 30 g",
+        "postre": "Leche 250 ml con cacao 100% 10 g y avena 30 g",
         "extras": {
-          "kcal": 390,
-          "proteina": 11,
-          "grasa": 10
-        },
-        "hecha": true
+          "kcal": 410,
+          "proteina": 16,
+          "grasa": 7
+        }
       }
     }
   ],

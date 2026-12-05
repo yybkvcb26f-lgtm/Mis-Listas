@@ -48,7 +48,10 @@
       "texto": "Pasta – 1 paquete de 500 g (necesitas 130 g) · BM",
       "hecho": true
     },
-    "Zanahorias – 1 bolsa de 1 kg (necesitas 450 g) · BM",
+    {
+      "texto": "Zanahorias – 1 bolsa de 1 kg (necesitas 450 g) · BM",
+      "hecho": true
+    },
     "Tomates cherry – 1 tarrina de 250 g (necesitas 200 g) · BM",
     {
       "texto": "Granola – 1 sobre de 250 g (necesitas 60 g) · BM",

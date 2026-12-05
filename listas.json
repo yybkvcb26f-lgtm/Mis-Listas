@@ -58,6 +58,9 @@
       "hecho": true
     },
     "Leche – 1 brick de 1 l (necesitas 750 ml) · BM",
-    "Avena – 1 sobre de 250 g (necesitas 90 g) · BM"
+    {
+      "texto": "Avena – 1 sobre de 250 g (necesitas 90 g) · BM",
+      "hecho": true
+    }
   ]
 }

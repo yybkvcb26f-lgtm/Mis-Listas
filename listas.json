@@ -57,7 +57,10 @@
       "texto": "Granola – 1 sobre de 250 g (necesitas 60 g) · BM",
       "hecho": true
     },
-    "Leche – 1 brick de 1 l (necesitas 750 ml) · BM",
+    {
+      "texto": "Leche – 1 brick de 1 l (necesitas 750 ml) · BM",
+      "hecho": true
+    },
     {
       "texto": "Avena – 1 sobre de 250 g (necesitas 90 g) · BM",
       "hecho": true

@@ -16,7 +16,10 @@
       "texto": "Presa ibérica – 220 g · Aldi",
       "hecho": true
     },
-    "Arroz – 1 vasito de 100 g (necesitas 70 g) · Aldi",
+    {
+      "texto": "Arroz – 1 vasito de 100 g (necesitas 70 g) · Aldi",
+      "hecho": true
+    },
     {
       "texto": "Queso – 1 paquete de 250 g (necesitas 70 g) · Aldi",
       "hecho": true

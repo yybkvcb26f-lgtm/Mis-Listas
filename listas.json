@@ -27,7 +27,10 @@
       "texto": "Entrecot – 250 g · Aldi",
       "hecho": true
     },
-    "Jamón cocido – 1 paquete de 200 g (necesitas 120 g) · Aldi",
+    {
+      "texto": "Jamón cocido – 1 paquete de 200 g (necesitas 120 g) · Aldi",
+      "hecho": true
+    },
     {
       "texto": "Kiwis – 4 ud · Aldi",
       "hecho": true

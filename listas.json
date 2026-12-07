@@ -17,7 +17,10 @@
       "hecho": true
     },
     "Arroz – 1 vasito de 100 g (necesitas 70 g) · Aldi",
-    "Queso – 1 paquete de 250 g (necesitas 70 g) · Aldi",
+    {
+      "texto": "Queso – 1 paquete de 250 g (necesitas 70 g) · Aldi",
+      "hecho": true
+    },
     "Yogur natural – 1 pack de 500 g (necesitas 250 g) · Aldi",
     {
       "texto": "Boniato – 300 g · Aldi",

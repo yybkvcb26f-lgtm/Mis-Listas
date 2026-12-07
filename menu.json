@@ -96,7 +96,8 @@
         "grasa": 15
       },
       "comida": {
-        "plato": "Pollo marinado con arroz y pimientos asados"
+        "plato": "Pollo marinado con arroz y pimientos asados",
+        "hecha": true
       },
       "cena": {
         "plato": "Salmón al horno con boniato",

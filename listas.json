@@ -5,7 +5,7 @@
       "hecho": true
     },
     {
-      "texto": "Tomate – 3 ud · Aldi",
+      "texto": "Tomate – 2 ud · Aldi",
       "hecho": true
     },
     {
@@ -21,7 +21,7 @@
       "hecho": true
     },
     {
-      "texto": "Queso – 1 paquete de 250 g (necesitas 70 g) · Aldi",
+      "texto": "Queso – 1 paquete de 250 g (necesitas 40 g) · Aldi",
       "hecho": true
     },
     {
@@ -34,10 +34,6 @@
     },
     {
       "texto": "Entrecot – 250 g · Aldi",
-      "hecho": true
-    },
-    {
-      "texto": "Jamón cocido – 1 paquete de 200 g (necesitas 120 g) · Aldi",
       "hecho": true
     },
     {
@@ -58,7 +54,6 @@
       "texto": "Chocolate 70% – 1 tableta de 100 g (necesitas 20 g) · Aldi",
       "hecho": true
     },
-    "Plátanos – 1 ud · Aldi",
     {
       "texto": "Pan – 2 barras de 250 g (necesitas 310 g) · Lidl",
       "hecho": true
@@ -71,16 +66,12 @@
       "hecho": true
     },
     {
-      "texto": "Cacao 100% – 1 bote de 250 g (necesitas 20 g) · Mercadona",
+      "texto": "Cacao 100% – 1 bote de 250 g (necesitas 10 g) · Mercadona",
       "hecho": true
     },
     "Crema de calabaza – 1 ud · BM",
     {
-      "texto": "Pasta – 1 paquete de 500 g (necesitas 130 g) · BM",
-      "hecho": true
-    },
-    {
-      "texto": "Zanahorias – 1 bolsa de 1 kg (necesitas 350 g) · BM",
+      "texto": "Zanahorias – 1 bolsa de 1 kg (necesitas 200 g) · BM",
       "hecho": true
     },
     "Tomates cherry – 1 tarrina de 250 g (necesitas 100 g) · BM",
@@ -89,11 +80,11 @@
       "hecho": true
     },
     {
-      "texto": "Leche – 1 brick de 1 l (necesitas 500 ml) · BM",
+      "texto": "Leche – 1 brick de 1 l (necesitas 250 ml) · BM",
       "hecho": true
     },
     {
-      "texto": "Avena – 1 sobre de 250 g (necesitas 60 g) · BM",
+      "texto": "Avena – 1 sobre de 250 g (necesitas 30 g) · BM",
       "hecho": true
     }
   ]

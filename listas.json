@@ -12,7 +12,7 @@
     "Aguacate – 1 ud (usas ½) · Aldi",
     "Queso – 1 paquete de 250 g (necesitas 110 g) · Aldi",
     "Yogur natural – 1 pack de 500 g (necesitas 435 g) · Aldi",
-    "Boniato – 550 g · Aldi",
+    "Boniato – 300 g · Aldi",
     "Entrecot – 250 g · Aldi",
     "Jamón cocido – 1 paquete de 200 g (necesitas 120 g) · Aldi",
     {
@@ -24,7 +24,6 @@
     "Arándanos – 1 tarrina de 125 g (necesitas 50 g) · Aldi",
     "Mango – 150 g · Aldi",
     "Chocolate 70% – 1 tableta de 100 g (necesitas 20 g) · Aldi",
-    "Manzanas – 1 ud · Aldi",
     "Plátanos – 1 ud · Aldi",
     {
       "texto": "Pan – 2 barras de 250 g (necesitas 310 g) · Lidl",
@@ -32,15 +31,14 @@
     },
     "Jamón ibérico – 1 sobre de 100 g (necesitas 80 g) · Lidl",
     "Atún – 80 g · Mercadona",
-    "Verduras para asar – 2 bolsas de 450 g (necesitas 575 g) · Mercadona",
+    "Verduras para asar – 1 bolsa de 450 g (necesitas 425 g) · Mercadona",
     {
       "texto": "Cebolla – 1 bolsa de 450 g (necesitas 75 g) · Mercadona",
       "hecho": true
     },
     "Wraps integrales – 1 paquete de 6 ud (necesitas 3 ud) · Mercadona",
-    "Salmón – 220 g · Mercadona",
     {
-      "texto": "Cacao 100% – 1 bote de 250 g (necesitas 30 g) · Mercadona",
+      "texto": "Cacao 100% – 1 bote de 250 g (necesitas 20 g) · Mercadona",
       "hecho": true
     },
     "Crema de calabaza – 1 ud · BM",
@@ -49,7 +47,7 @@
       "hecho": true
     },
     {
-      "texto": "Zanahorias – 1 bolsa de 1 kg (necesitas 450 g) · BM",
+      "texto": "Zanahorias – 1 bolsa de 1 kg (necesitas 350 g) · BM",
       "hecho": true
     },
     "Tomates cherry – 1 tarrina de 250 g (necesitas 200 g) · BM",
@@ -58,11 +56,11 @@
       "hecho": true
     },
     {
-      "texto": "Leche – 1 brick de 1 l (necesitas 750 ml) · BM",
+      "texto": "Leche – 1 brick de 1 l (necesitas 500 ml) · BM",
       "hecho": true
     },
     {
-      "texto": "Avena – 1 sobre de 250 g (necesitas 90 g) · BM",
+      "texto": "Avena – 1 sobre de 250 g (necesitas 60 g) · BM",
       "hecho": true
     }
   ]

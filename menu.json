@@ -133,7 +133,8 @@
           "kcal": 410,
           "proteina": 16,
           "grasa": 7
-        }
+        },
+        "hecha": true
       }
     }
   ],

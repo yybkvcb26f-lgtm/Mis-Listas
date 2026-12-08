@@ -77,7 +77,10 @@
       "texto": "Zanahorias – 1 bolsa de 1 kg (necesitas 100 g) · BM",
       "hecho": true
     },
-    "Tomates cherry – 1 tarrina de 250 g (necesitas 100 g) · BM",
+    {
+      "texto": "Tomates cherry – 1 tarrina de 250 g (necesitas 100 g) · BM",
+      "hecho": true
+    },
     {
       "texto": "Granola – 1 sobre de 250 g (necesitas 60 g) · BM",
       "hecho": true

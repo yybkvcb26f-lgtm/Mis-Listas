@@ -58,7 +58,10 @@
       "texto": "Pan – 2 barras de 250 g (necesitas 310 g) · Lidl",
       "hecho": true
     },
-    "Jamón ibérico – 1 sobre de 100 g (necesitas 80 g) · Lidl",
+    {
+      "texto": "Jamón ibérico – 1 sobre de 100 g (necesitas 80 g) · Lidl",
+      "hecho": true
+    },
     "Atún – 80 g · Mercadona",
     "Verduras para asar – 1 bolsa de 450 g (necesitas 275 g) · Mercadona",
     {

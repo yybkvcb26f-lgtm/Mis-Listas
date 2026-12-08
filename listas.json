@@ -60,7 +60,10 @@
       "texto": "Pan – 1 barra de 250 g (necesitas 180 g) · Lidl",
       "hecho": true
     },
-    "Atún – 80 g · Mercadona",
+    {
+      "texto": "Atún – 80 g · Mercadona",
+      "hecho": true
+    },
     "Verduras para asar – 1 bolsa de 450 g (necesitas 275 g) · Mercadona",
     {
       "texto": "Cebolla – 1 bolsa de 450 g (necesitas 75 g) · Mercadona",

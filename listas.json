@@ -72,7 +72,10 @@
       "texto": "Cebolla – 1 bolsa de 450 g (necesitas 75 g) · Mercadona",
       "hecho": true
     },
-    "Crema de calabaza – 1 ud · BM",
+    {
+      "texto": "Crema de calabaza – 1 ud · BM",
+      "hecho": true
+    },
     {
       "texto": "Zanahorias – 1 bolsa de 1 kg (necesitas 100 g) · BM",
       "hecho": true

@@ -48,7 +48,10 @@
       "texto": "Arándanos – 1 tarrina de 125 g (necesitas 50 g) · Aldi",
       "hecho": true
     },
-    "Mango – 150 g · Aldi",
+    {
+      "texto": "Mango – 150 g · Aldi",
+      "hecho": true
+    },
     {
       "texto": "Chocolate 70% – 1 tableta de 100 g (necesitas 20 g) · Aldi",
       "hecho": true

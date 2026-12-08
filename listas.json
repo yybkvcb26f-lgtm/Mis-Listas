@@ -1,14 +1,6 @@
 {
   "compra": [
     {
-      "texto": "Huevos – 1 docena de 12 ud (necesitas 4 ud) · Aldi",
-      "hecho": true
-    },
-    {
-      "texto": "Tomate – 1 ud · Aldi",
-      "hecho": true
-    },
-    {
       "texto": "Presa ibérica – 220 g · Aldi",
       "hecho": true
     },
@@ -17,31 +9,11 @@
       "hecho": true
     },
     {
-      "texto": "Yogur natural – 1 pack de 500 g (necesitas 125 g) · Aldi",
-      "hecho": true
-    },
-    {
-      "texto": "Kiwis – 2 ud · Aldi",
-      "hecho": true
-    },
-    {
-      "texto": "Frambuesas – 1 tarrina de 150 g (necesitas 80 g) · Aldi",
-      "hecho": true
-    },
-    {
       "texto": "Mango – 150 g · Aldi",
       "hecho": true
     },
     {
       "texto": "Chocolate 70% – 1 tableta de 100 g (necesitas 20 g) · Aldi",
-      "hecho": true
-    },
-    {
-      "texto": "Pan – 1 barra de 250 g (necesitas 100 g) · Lidl",
-      "hecho": true
-    },
-    {
-      "texto": "Atún – 80 g · Mercadona",
       "hecho": true
     },
     {
@@ -54,14 +26,6 @@
     },
     {
       "texto": "Zanahorias – 1 bolsa de 1 kg (necesitas 100 g) · BM",
-      "hecho": true
-    },
-    {
-      "texto": "Tomates cherry – 1 tarrina de 250 g (necesitas 100 g) · BM",
-      "hecho": true
-    },
-    {
-      "texto": "Granola – 1 sobre de 250 g (necesitas 30 g) · BM",
       "hecho": true
     }
   ]

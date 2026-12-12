@@ -31,7 +31,10 @@
     },
     "Quinoa – 90 g · Mercadona",
     "Salmón – 180 g · Mercadona",
-    "Atún – 80 g · Mercadona",
+    {
+      "texto": "Atún – 80 g · Mercadona",
+      "hecho": true
+    },
     "Verduras para asar – 2 bolsas de 450 g (necesitas 500 g) · Mercadona",
     "Wraps integrales – 1 paquete de 6 ud (necesitas 3 ud) · Mercadona",
     "Cebolla – 1 bolsa de 450 g (necesitas 50 g) · Mercadona",

@@ -47,7 +47,10 @@
     "Zanahorias – 1 bolsa de 1 kg (necesitas 450 g) · BM",
     "Crema de calabaza – 1 ud · BM",
     "Leche – 1 brick de 1 l (necesitas 500 ml) · BM",
-    "Avena – 1 sobre de 250 g (necesitas 60 g) · BM",
+    {
+      "texto": "Avena – 1 sobre de 250 g (necesitas 60 g) · BM",
+      "hecho": true
+    },
     "Tomates cherry – 1 tarrina de 250 g (necesitas 200 g) · BM",
     "Granola – 1 sobre de 250 g (necesitas 120 g) · BM"
   ]

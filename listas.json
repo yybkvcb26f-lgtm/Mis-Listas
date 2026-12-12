@@ -38,7 +38,10 @@
     "Verduras para asar – 2 bolsas de 450 g (necesitas 500 g) · Mercadona",
     "Wraps integrales – 1 paquete de 6 ud (necesitas 3 ud) · Mercadona",
     "Cebolla – 1 bolsa de 450 g (necesitas 50 g) · Mercadona",
-    "Cacao 100% – 1 bote de 250 g (necesitas 20 g) · Mercadona",
+    {
+      "texto": "Cacao 100% – 1 bote de 250 g (necesitas 20 g) · Mercadona",
+      "hecho": true
+    },
     "Leche de coco – 1 brick de 200 ml (necesitas 100 ml) · BM",
     "Pasta – 1 paquete de 500 g (necesitas 260 g) · BM",
     "Zanahorias – 1 bolsa de 1 kg (necesitas 450 g) · BM",

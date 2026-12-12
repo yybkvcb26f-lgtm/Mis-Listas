@@ -18,7 +18,10 @@
     "Frambuesas – 2 tarrinas de 150 g (necesitas 240 g) · Aldi",
     "Mango – 150 g · Aldi",
     "Arándanos – 1 tarrina de 125 g (necesitas 50 g) · Aldi",
-    "Fresas – 150 g · Aldi",
+    {
+      "texto": "Fresas – 150 g · Aldi",
+      "hecho": true
+    },
     "Chocolate 70% – 1 tableta de 100 g (necesitas 20 g) · Aldi",
     "Plátanos – 3 ud · Aldi",
     "Pan – 2 barras de 250 g (necesitas 310 g) · Lidl",

@@ -22,7 +22,10 @@
       "texto": "Fresas – 150 g · Aldi",
       "hecho": true
     },
-    "Chocolate 70% – 1 tableta de 100 g (necesitas 20 g) · Aldi",
+    {
+      "texto": "Chocolate 70% – 1 tableta de 100 g (necesitas 20 g) · Aldi",
+      "hecho": true
+    },
     "Plátanos – 3 ud · Aldi",
     "Pan – 2 barras de 250 g (necesitas 310 g) · Lidl",
     {

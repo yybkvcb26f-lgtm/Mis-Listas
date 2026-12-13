@@ -64,6 +64,9 @@
       "hecho": true
     },
     "Papel cocina · Aldi",
-    "Toallitas · BM"
+    {
+      "texto": "Toallitas · BM",
+      "hecho": true
+    }
   ]
 }

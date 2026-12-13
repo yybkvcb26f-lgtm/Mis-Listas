@@ -45,7 +45,10 @@
       "texto": "Cacao 100% – 1 bote de 250 g (necesitas 10 g) · Mercadona",
       "hecho": true
     },
-    "Leche de coco – 1 brick de 200 ml (necesitas 100 ml) · BM",
+    {
+      "texto": "Leche de coco – 1 brick de 200 ml (necesitas 100 ml) · BM",
+      "hecho": true
+    },
     "Pasta – 1 paquete de 500 g (necesitas 130 g) · BM",
     "Leche – 1 brick de 1 l (necesitas 250 ml) · BM",
     {

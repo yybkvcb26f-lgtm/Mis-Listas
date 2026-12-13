@@ -1,7 +1,7 @@
 {
   "compra": [
-    "Aguacate – 1 ud · Aldi",
-    "Tomate – 4 ud · Aldi",
+    "Aguacate – 1 ud (usas ½) · Aldi",
+    "Tomate – 3 ud · Aldi",
     "Huevos – 1 docena de 12 ud (necesitas 4 ud) · Aldi",
     "Entrecot – 250 g · Aldi",
     "Boniato – 300 g · Aldi",
@@ -15,7 +15,6 @@
     "Jamón cocido – 1 paquete de 200 g (necesitas 120 g) · Aldi",
     "Carne picada de ternera – 1 bandeja de 400 g (necesitas 150 g) · Aldi",
     "Tomate triturado – 1 bote de 400 g (necesitas 150 g) · Aldi",
-    "Kiwis – 2 ud · Aldi",
     "Manzanas – 1 ud · Aldi",
     "Yogur natural – 1 pack de 500 g (necesitas 500 g) · Aldi",
     "Frambuesas – 2 tarrinas de 150 g (necesitas 240 g) · Aldi",
@@ -35,8 +34,6 @@
       "texto": "Jamón ibérico – 1 sobre de 100 g (necesitas 80 g) · Lidl",
       "hecho": true
     },
-    "Quinoa – 90 g · Mercadona",
-    "Salmón – 180 g · Mercadona",
     {
       "texto": "Atún – 80 g · Mercadona",
       "hecho": true
@@ -45,16 +42,16 @@
     "Wraps integrales – 1 paquete de 6 ud (necesitas 3 ud) · Mercadona",
     "Cebolla – 1 bolsa de 450 g (necesitas 50 g) · Mercadona",
     {
-      "texto": "Cacao 100% – 1 bote de 250 g (necesitas 20 g) · Mercadona",
+      "texto": "Cacao 100% – 1 bote de 250 g (necesitas 10 g) · Mercadona",
       "hecho": true
     },
     "Leche de coco – 1 brick de 200 ml (necesitas 100 ml) · BM",
     "Pasta – 1 paquete de 500 g (necesitas 260 g) · BM",
-    "Zanahorias – 1 bolsa de 1 kg (necesitas 450 g) · BM",
+    "Zanahorias – 1 bolsa de 1 kg (necesitas 350 g) · BM",
     "Crema de calabaza – 1 ud · BM",
-    "Leche – 1 brick de 1 l (necesitas 500 ml) · BM",
+    "Leche – 1 brick de 1 l (necesitas 250 ml) · BM",
     {
-      "texto": "Avena – 1 sobre de 250 g (necesitas 60 g) · BM",
+      "texto": "Avena – 1 sobre de 250 g (necesitas 30 g) · BM",
       "hecho": true
     },
     "Tomates cherry – 1 tarrina de 250 g (necesitas 200 g) · BM",

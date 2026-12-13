@@ -49,7 +49,10 @@
       "texto": "Leche de coco – 1 brick de 200 ml (necesitas 100 ml) · BM",
       "hecho": true
     },
-    "Pasta – 1 paquete de 500 g (necesitas 130 g) · BM",
+    {
+      "texto": "Pasta – 1 paquete de 500 g (necesitas 130 g) · BM",
+      "hecho": true
+    },
     "Leche – 1 brick de 1 l (necesitas 250 ml) · BM",
     {
       "texto": "Avena – 1 sobre de 250 g (necesitas 30 g) · BM",

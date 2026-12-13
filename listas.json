@@ -27,7 +27,10 @@
     "Mango – 150 g · Aldi",
     "Arándanos – 1 tarrina de 125 g (necesitas 50 g) · Aldi",
     "Plátanos – 1 ud · Aldi",
-    "Pan – 1 barra de 250 g (necesitas 230 g) · Lidl",
+    {
+      "texto": "Pan – 1 barra de 250 g (necesitas 230 g) · Lidl",
+      "hecho": true
+    },
     {
       "texto": "Jamón ibérico – 1 sobre de 100 g (necesitas 80 g) · Lidl",
       "hecho": true

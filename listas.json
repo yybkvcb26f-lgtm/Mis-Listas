@@ -13,14 +13,6 @@
       "texto": "Arroz – 1 vasito de 100 g (necesitas 80 g) · Aldi",
       "hecho": true
     },
-    {
-      "texto": "Carne picada de ternera – 1 bandeja de 400 g (necesitas 150 g) · Lidl",
-      "hecho": true
-    },
-    {
-      "texto": "Tomate triturado – 1 bote de 400 g (necesitas 150 g) · Aldi",
-      "hecho": true
-    },
     "Manzanas – 1 ud · Aldi",
     "Yogur natural – 1 pack de 500 g (necesitas 250 g) · Aldi",
     "Frambuesas – 1 tarrina de 150 g (necesitas 80 g) · Aldi",
@@ -39,18 +31,13 @@
       "texto": "Atún – 80 g · Mercadona",
       "hecho": true
     },
-    "Verduras para asar – 2 bolsas de 450 g (necesitas 500 g) · Mercadona",
-    "Cebolla – 1 bolsa de 450 g (necesitas 50 g) · Mercadona",
+    "Verduras para asar – 1 bolsa de 450 g (necesitas 450 g) · Mercadona",
     {
       "texto": "Cacao 100% – 1 bote de 250 g (necesitas 10 g) · Mercadona",
       "hecho": true
     },
     {
       "texto": "Leche de coco – 1 brick de 200 ml (necesitas 100 ml) · BM",
-      "hecho": true
-    },
-    {
-      "texto": "Pasta – 1 paquete de 500 g (necesitas 130 g) · BM",
       "hecho": true
     },
     {

@@ -11,7 +11,10 @@
       "hecho": true
     },
     "Carne picada de ternera – 1 bandeja de 400 g (necesitas 150 g) · Aldi",
-    "Tomate triturado – 1 bote de 400 g (necesitas 150 g) · Aldi",
+    {
+      "texto": "Tomate triturado – 1 bote de 400 g (necesitas 150 g) · Aldi",
+      "hecho": true
+    },
     "Manzanas – 1 ud · Aldi",
     "Yogur natural – 1 pack de 500 g (necesitas 250 g) · Aldi",
     "Frambuesas – 1 tarrina de 150 g (necesitas 80 g) · Aldi",

@@ -1,6 +1,9 @@
 {
   "compra": [
-    "Tomate – 1 ud · Aldi",
+    {
+      "texto": "Tomate – 1 ud · Aldi",
+      "hecho": true
+    },
     {
       "texto": "Queso – 1 paquete de 250 g (necesitas 40 g) · Aldi",
       "hecho": true

@@ -1,7 +1,6 @@
 {
   "compra": [
-    "Tomate – 2 ud · Aldi",
-    "Huevos – 1 docena de 12 ud (necesitas 4 ud) · Aldi",
+    "Tomate – 1 ud · Aldi",
     {
       "texto": "Queso – 1 paquete de 250 g (necesitas 40 g) · Aldi",
       "hecho": true
@@ -11,20 +10,13 @@
       "texto": "Arroz – 1 vasito de 100 g (necesitas 80 g) · Aldi",
       "hecho": true
     },
-    "Manzanas – 1 ud · Aldi",
-    "Yogur natural – 1 pack de 500 g (necesitas 125 g) · Aldi",
-    "Frambuesas – 1 tarrina de 150 g (necesitas 80 g) · Aldi",
     "Plátanos – 1 ud · Aldi",
     {
-      "texto": "Pan – 1 barra de 250 g (necesitas 230 g) · Lidl",
+      "texto": "Pan – 1 barra de 250 g (necesitas 130 g) · Lidl",
       "hecho": true
     },
     {
       "texto": "Jamón ibérico – 1 sobre de 100 g (necesitas 80 g) · Lidl",
-      "hecho": true
-    },
-    {
-      "texto": "Atún – 80 g · Mercadona",
       "hecho": true
     },
     "Verduras para asar – 1 bolsa de 450 g (necesitas 250 g) · Mercadona",
@@ -45,11 +37,7 @@
       "hecho": true
     },
     {
-      "texto": "Tomates cherry – 1 tarrina de 250 g (necesitas 200 g) · BM",
-      "hecho": true
-    },
-    {
-      "texto": "Granola – 1 sobre de 250 g (necesitas 30 g) · BM",
+      "texto": "Tomates cherry – 1 tarrina de 250 g (necesitas 100 g) · BM",
       "hecho": true
     },
     "Papel cocina · Aldi",

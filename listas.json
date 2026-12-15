@@ -19,7 +19,10 @@
       "texto": "Jamón ibérico – 1 sobre de 100 g (necesitas 80 g) · Lidl",
       "hecho": true
     },
-    "Verduras para asar – 1 bolsa de 450 g (necesitas 250 g) · Mercadona",
+    {
+      "texto": "Verduras para asar – 1 bolsa de 450 g (necesitas 250 g) · Mercadona",
+      "hecho": true
+    },
     {
       "texto": "Cacao 100% – 1 bote de 250 g (necesitas 10 g) · Mercadona",
       "hecho": true

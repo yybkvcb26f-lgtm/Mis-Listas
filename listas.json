@@ -16,7 +16,10 @@
       "texto": "Arroz – 1 vasito de 100 g (necesitas 80 g) · Aldi",
       "hecho": true
     },
-    "Plátanos – 1 ud · Aldi",
+    {
+      "texto": "Plátanos – 1 ud · Aldi",
+      "hecho": true
+    },
     {
       "texto": "Pan – 1 barra de 250 g (necesitas 130 g) · Lidl",
       "hecho": true

@@ -43,7 +43,10 @@
       "texto": "Tomates cherry – 1 tarrina de 250 g (necesitas 100 g) · BM",
       "hecho": true
     },
-    "Papel cocina · Aldi",
+    {
+      "texto": "Papel cocina · Aldi",
+      "hecho": true
+    },
     {
       "texto": "Toallitas · BM",
       "hecho": true

@@ -101,7 +101,8 @@
         "grasa": 15
       },
       "comida": {
-        "plato": "Pollo al curry con leche de coco y verduras asadas"
+        "plato": "Pollo al curry con leche de coco y verduras asadas",
+        "hecha": true
       },
       "cena": {
         "plato": "Ensalada templada de pasta con jamón cocido",

@@ -128,13 +128,22 @@
     }
     .search.has-text .clear { display: block; }
 
+    /* Barra de pestañas fija abajo (como en las apps del móvil) */
     .tabs {
-      margin-top: 14px;
+      position: fixed;
+      left: 50%;
+      bottom: 0;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 720px;
+      z-index: 20;
       display: flex;
       gap: 6px;
-      padding: 5px;
-      background: var(--chip);
-      border-radius: 16px;
+      padding: 6px 12px calc(env(safe-area-inset-bottom) + 6px);
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+      backdrop-filter: saturate(180%) blur(18px);
+      -webkit-backdrop-filter: saturate(180%) blur(18px);
+      border-top: 1px solid var(--border);
     }
     .tab {
       flex: 1;
@@ -188,7 +197,7 @@
       color: #fff;
     }
 
-    main { padding: 8px 20px calc(env(safe-area-inset-bottom) + 32px); }
+    main { padding: 8px 20px calc(env(safe-area-inset-bottom) + 110px); }
     .resumen {
       color: var(--muted);
       font-size: 0.85rem;
@@ -492,7 +501,6 @@
           </button>
         </div>
       </div>
-      <nav class="tabs" role="tablist" id="tabs"></nav>
       <div class="search" id="searchBox">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         <input id="buscar" type="search" placeholder="Buscar en la lista…" autocomplete="off" enterkeyhint="search">
@@ -502,6 +510,7 @@
     </header>
     <main id="contenido" role="tabpanel"></main>
   </div>
+  <nav class="tabs" role="tablist" id="tabs" aria-label="Listas"></nav>
 
   <script>
     // --- Configuración del repositorio ---
@@ -1745,10 +1754,12 @@
     }
 
     function seleccionar(clave) {
+      const cambia = clave !== activa;
       activa = clave;
       editando = null;
       history.replaceState(null, "", "#" + clave);
       render();
+      if (cambia) window.scrollTo(0, 0); // al cambiar de pestaña, empezar desde arriba
     }
 
     buscarEl.addEventListener("input", () => {
